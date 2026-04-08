@@ -65,8 +65,14 @@ function Nav() {
 
 function Hero() {
   return (
-    <section className="min-h-screen flex flex-col justify-center max-w-5xl mx-auto px-8 pt-24">
-      <div className="max-w-2xl">
+    <section style={{
+      height: 'calc(100vh - 57px)',
+      marginTop: '57px',
+      display: 'flex',
+      alignItems: 'center',
+    }}>
+      <div className="max-w-5xl mx-auto px-8 w-full">
+        <div className="max-w-2xl">
         <p
           className="text-xs uppercase tracking-widest mb-8"
           style={{ color: 'var(--accent-dim)', letterSpacing: '0.2em' }}
@@ -110,6 +116,7 @@ function Hero() {
           className="mt-2 h-px w-16"
           style={{ backgroundColor: 'var(--accent)', opacity: 0.4 }}
         />
+        </div>
       </div>
     </section>
   )
@@ -117,7 +124,7 @@ function Hero() {
 
 function Work() {
   return (
-    <section className="max-w-5xl mx-auto px-8 py-32">
+    <section style={{ padding: '8rem 0' }} className="max-w-5xl mx-auto px-8">
       <p
         className="text-xs uppercase tracking-widest mb-16"
         style={{ color: 'var(--accent-dim)', letterSpacing: '0.2em' }}
@@ -160,8 +167,8 @@ function Work() {
 
 function About() {
   return (
-    <section className="max-w-5xl mx-auto px-8 py-32" style={{ borderTop: '1px solid var(--border)' }}>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+    <section style={{ padding: '8rem 0', borderTop: '1px solid var(--border)' }} className="max-w-5xl mx-auto px-8">
+      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem', alignItems: 'start' }}>
         <div>
           <p
             className="text-xs uppercase tracking-widest mb-8"
@@ -195,8 +202,8 @@ function About() {
 function Connect() {
   return (
     <section
-      className="max-w-5xl mx-auto px-8 py-32"
-      style={{ borderTop: '1px solid var(--border)' }}
+      style={{ padding: '8rem 0', borderTop: '1px solid var(--border)' }}
+      className="max-w-5xl mx-auto px-8"
     >
       <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-8">
         <div>

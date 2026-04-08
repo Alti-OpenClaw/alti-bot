@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+dist/
+dist-flat.zip
+dist.zip
+*.zip
+.playwright-mcp/
